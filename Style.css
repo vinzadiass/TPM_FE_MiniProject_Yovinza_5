@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@300;400;500;700;900&display=swap');
+:root {
+--Navy: #061B38;
+--Primary-blue: #0876D1;
+--Bright-blue: #31B7F4;
+--Light-blue: #EAF5FF;
+--Main-text: #152238;
+--Secondary-text: #718096;
+--Footer-text: #C2DDFF;
+
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Zen Kaku Gothic Antique", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--Navy);
+  background-image: url("Assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.corner_button {
+  position: absolute; 
+  top: 18px;
+  right: 7%;
+  padding: 13px 24px;
+  border: 1px solid rgba(234, 245, 255, 0.6);
+  border-radius: 3px;
+  color: var(--Light-blue);
+  font-size: 8px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.corner_button:hover {
+    background-color:rgba(234, 245, 255, 0.15);
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    min-height: 452px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(6,27,56, 0.45);
+}
+
+.card_img {
+    flex: 0 0 51%;
+    background-image: url("Assets/onloginbox.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card_form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 72px;
+}
+
+.card_form h1 {
+    font-size: 29px;
+    width: fit-content;
+    background: linear-gradient(90deg, var(--Navy) 0%, var(--Primary-blue) 55%, var(--Bright-blue) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    margin: 8px 0 28px;
+    font-size: 10px;
+    color:var(--Secondary-text);
+}
+
+.field {
+    margin-bottom: 6px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 10px;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    color:var(--Secondary-text);
+}
+
+.field input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--Footer-text);
+    border-radius: 10px;
+    font-size: 9px;
+    color: var(--Main-text);
+    transition: border-color 0.3s, background-color 0.3s, box-shadow 0.3s;
+}
+
+.field input::placeholder{
+    font-size: 9px;
+    color: var(--Secondary-text);
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--Bright-blue);
+  background-color: var(--Light-blue);
+  box-shadow: 0 0 0 3px rgba(49, 183, 244, 0.2);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-size: 10px;
+  color: var(--Secondary-text);
+  cursor: pointer;
+}
+
+.check input {
+  accent-color: var(--Bright-blue);
+}
+
+.primary_button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 2px;
+  background-color: var(--Navy);
+  color: #ffffff;
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(6, 27, 56, 0.3);
+  transition: background-color 0.3s;
+}
+
+.primary_button:hover {
+  background-color: var(--Primary-blue);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0 14px;
+  font-size: 8px;
+  color: var(--Secondary-text);
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--Footer-text);
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social button {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 3px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 4px rgba(6, 27, 56, 0.2);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.social button:hover {
+  background-color: var(--Light-blue);
+}
+
+.social img {
+  width: 14px;
+  height: 14px;
+}
+
+.copyright {
+  font-size: 10px;
+  color: var(--Footer-text);
+}
+
+.card_form h1 + form {
+    margin-top: 28px;
+}
+
+.register .field {
+    margin-bottom: 14px;
+}
+
+.check a {
+    color: inherit;
+}
+
+@media (max-width: 700px) {
+    .card {
+        flex-direction: column;
+    }
+    .card_img {
+        flex: 0 0 140px;
+    }
+    
+    .card_form {
+        padding: 32px 24px;
+    }
+    
+    .corner_button {
+        right: 20px;
+    }
+    
+    .social button {
+        width: 36px;
+        height: 36px;
+    }
+}
